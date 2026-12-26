@@ -1,12 +1,12 @@
 {
-  "name": "DANUWA-MD",
+  "name": "KAVI X PRO",
   "version": "1.0.0",
   "description": "A Powerfull Whatsapp Bot",
   "main": "index.js",
   "scripts": {
-    "start": "pm2 start index.js --deep-monitoring --attach --name DANUWA-MD",
-    "stop": "pm2 stop DANUWA-MD",
-    "restart": "pm2 restart DANUWA-MD"
+    "start": "pm2 start index.js --deep-monitoring --attach --name KAVI X PRO",
+    "stop": "pm2 stop KAVI X PRO ",
+    "restart": "pm2 restart KAVI X PRO"
   },
   "dependencies": {
     "@whiskeysockets/baileys": "^6.7.16",
