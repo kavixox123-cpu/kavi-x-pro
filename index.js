@@ -179,7 +179,7 @@ async function connectToWA() {
 ensureSessionFile();
 
 app.get("/", (req, res) => {
-  res.send("Hey GIRLS AND BOYS , KAVI X PRO started✅");
+  res.send("Hi GIRLS AND BOYS , KAVI X PRO started✅");
 });
 
 app.listen(port, () => console.log(`Server listening on http://localhost:${port}`));
