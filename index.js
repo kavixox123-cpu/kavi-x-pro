@@ -89,7 +89,7 @@ async function connectToWA() {
 
       const up = `KAVI X PRO connected enjoy boys and girl ✅\n\nPREFIX: ${prefix}`;
       await danuwa.sendMessage(ownerNumber[0] + "@s.whatsapp.net", {
-        image: { url: `https://github.com/DANUWA-MD/DANUWA-MD/blob/main/images/DANUWA-MD.png?raw=true` },
+        image: { url: `https://github.com/kavixox123-cpu/kavi-x-pro/blob/main/image/IMG-20261226-WA0000.jpg` },
         caption: up
       });
 
@@ -179,7 +179,7 @@ async function connectToWA() {
 ensureSessionFile();
 
 app.get("/", (req, res) => {
-  res.send("Hey, DANUWA-MD started✅");
+  res.send("Hey GIRLS AND BOYS , KAVI X PRO started✅");
 });
 
 app.listen(port, () => console.log(`Server listening on http://localhost:${port}`));
