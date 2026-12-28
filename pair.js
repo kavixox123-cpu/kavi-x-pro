@@ -28,14 +28,14 @@ const {
 const FIREBASE_URL = 'your-firebase-db-url';
 
 const config = {
-    BOT_NAME: 'YOUET-BOT-NAME',
-    BOT_FOOTER: 'YOUET-BOT-FOOTER',
+    BOT_NAME: 'KAVI X PRO',
+    BOT_FOOTER: 'KAVI',
     PREFIX: '.',
     MAX_RETRIES: 3,
-    GROUP_INVITE_LINK: 'https://chat.whatsapp.com/xxxxxxx',
+    GROUP_INVITE_LINK: '',
     RCD_IMAGE_PATH: 'https://i.ibb.co/xxxxxx.png',
     OTP_EXPIRY: 300000,
-    OWNER_NUMBER: 'YOUR-NUMBER'
+    OWNER_NUMBER: '0774970675'
 };
 
 const activeSockets = new Map();
