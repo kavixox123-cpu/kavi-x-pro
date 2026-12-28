@@ -33,7 +33,7 @@ const config = {
     PREFIX: '.',
     MAX_RETRIES: 3,
     GROUP_INVITE_LINK: 'https://chat.whatsapp.com/CHzENHcLcOH0uasj8evhqt?s=sh&p=i&iam=2',
-    RCD_IMAGE_PATH: ' snapshot=3d390cd1-425e-48a2-9c09-7dfc7d5a4629}',
+    RCD_IMAGE_PATH: 'https://placehold.co/600x600/111827/FFFFFF.jpg?text=KAVI+X+PRO',
     OTP_EXPIRY: 300000,
     OWNER_NUMBER: '0774970675'
 };
