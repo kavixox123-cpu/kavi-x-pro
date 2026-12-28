@@ -33,9 +33,9 @@ const config = {
     PREFIX: '.',
     MAX_RETRIES: 3,
     GROUP_INVITE_LINK: 'https://chat.whatsapp.com/CHzENHcLcOH0uasj8evhqt?s=sh&p=i&iam=2',
-    RCD_IMAGE_PATH: 'https://i.ibb.co/xxxxxx.png',
+    RCD_IMAGE_PATH: 'https://github.com/kavixox123-cpu/kavi-x-pro/blob/main/image/IMG-20261226-WA0001.jpg',
     OTP_EXPIRY: 300000,
-    OWNER_NUMBER: 'YOUR-NUMBER'
+    OWNER_NUMBER: '0774970675'
 };
 
 const activeSockets = new Map();
