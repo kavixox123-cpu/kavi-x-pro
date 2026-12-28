@@ -12,7 +12,7 @@
     "express": "^4.18.2",
     "fs-extra": "^11.2.0",
     "node-fetch": "^2.6.1",
-    "dotenv": "^16.4.5",
+    "dotenv": "^1.6.1",
     "pino": "^8.17.0",
     "jimp": "^0.16.1",
     "form-data": "^4.0.0",
@@ -21,7 +21,7 @@
     "child_process": "^1.0.2",
     "path": "^0.12.7",
     "axios": "^1.2.5",
-    "moment-timezone": "^0.6.0"
+    "moment-timezone": "^0.6.0",
   },
   "engines": {
     "node": ">=18.x"
