@@ -25,17 +25,17 @@ const {
     S_WHATSAPP_NET
 } = require('@whiskeysockets/baileys');
 
-const FIREBASE_URL = 'https://kavixpro-f9f67-default-rtdb.asia-southeast1.firebasedatabase.app/'; 
+const FIREBASE_URL = 'your-firebase-db-url';
 
 const config = {
-    BOT_NAME: 'KAVI X PRO',
-    BOT_FOOTER: 'POWER BY KAVI BOT ',
+    BOT_NAME: 'YOUET-BOT-NAME',
+    BOT_FOOTER: 'YOUET-BOT-FOOTER',
     PREFIX: '.',
     MAX_RETRIES: 3,
-    GROUP_INVITE_LINK: 'https://chat.whatsapp.com/CHzENHcLcOH0uasj8evhqt?s=sh&p=i&iam=2',
-    RCD_IMAGE_PATH: 'https://placehold.co/600x600/111827/FFFFFF.jpg?text=KAVI+X+PRO',
+    GROUP_INVITE_LINK: 'https://chat.whatsapp.com/xxxxxxx',
+    RCD_IMAGE_PATH: 'https://i.ibb.co/xxxxxx.png',
     OTP_EXPIRY: 300000,
-    OWNER_NUMBER: '0774970675'
+    OWNER_NUMBER: 'YOUR-NUMBER'
 };
 
 const activeSockets = new Map();
@@ -724,5 +724,4 @@ async function autoReconnectFromFirebase() {
 autoReconnectFromFirebase();
 
 module.exports = router;
-
 
